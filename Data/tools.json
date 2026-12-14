@@ -720,6 +720,15 @@
     "responsible_use": "Use only lawfully accessible information; verify source terms, accuracy, and privacy implications."
   },
   {
+    "name": "UserSearch",
+    "description": "Professional username, email and phone research across public and premium data in one platform",
+    "access": "Some username searches need no account; full access requires an approved professional account (18+); premium data is paid",
+    "category": "Usernames, Social & People Search",
+    "url": "https://usersearch.com/",
+    "id": "usersearch",
+    "responsible_use": "Use only for authorized investigations; minimize personal data collection and corroborate matches with independent evidence."
+  },
+  {
     "name": "Namechk",
     "description": "Username and domain availability",
     "access": "Public service",
