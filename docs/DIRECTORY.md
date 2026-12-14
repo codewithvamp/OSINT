@@ -160,6 +160,7 @@ Access labels are indicative. Visit providers for current access, licensing, and
 |---|---|---|
 | [Sherlock](https://github.com/sherlock-project/sherlock) | Check username presence across public platforms | Free open-source tool |
 | [WhatsMyName](https://whatsmyname.app) | Username lookup across websites | Public service |
+| [UserSearch](https://usersearch.com/) | Professional username, email and phone research across public and premium data in one platform | Some username searches need no account; full access requires an approved professional account (18+); premium data is paid |
 | [Namechk](https://namechk.com) | Username and domain availability | Public service |
 | [Social Searcher](https://www.social-searcher.com) | Search public social content | Free tier; paid features |
 | [Mastodon](https://joinmastodon.org) | Discover public federated profiles | Public platform; account optional |

@@ -7,7 +7,7 @@
 [Browse all tools](docs/DIRECTORY.md) · [Responsible use](RESPONSIBLE_USE.md) · [Contribute](CONTRIBUTING.md) · [JSON](data/tools.json) · [CSV](data/tools.csv)
 
 ## At a glance
-- **106 catalog entries** across **15 categories** (including tools listed in multiple relevant categories).
+- **107 catalog entries** across **15 categories** (including tools listed in multiple relevant categories).
 - Tool descriptions, official/project URLs and indicative access requirements.
 - Machine-readable JSON and CSV, suitable for a future searchable website.
 - Python standard-library validation and GitHub Actions checks.
@@ -26,7 +26,7 @@
 - **Internet Exposure & Cyber Intelligence** — 9 entries
 - **Code, Packages & Developer Footprint** — 7 entries
 - **Images, Video & Metadata** — 6 entries
-- **Usernames, Social & People Search** — 5 entries
+- **Usernames, Social & People Search** — 6 entries
 - **Email, Organizations & Breach Awareness** — 6 entries
 - **Osint Workflows & Learning** — 6 entries
 
